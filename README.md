@@ -38,11 +38,11 @@ Last Updated: Tuesday, December 1st, 2026, 1:11:16 AM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¿Cuándo debo usar un MCP y cuándo un skill?](https://www.youtube.com/watch?v=bd5mcwAId_Y)
 - [A veces olvidamos que el software es el mejor negocio del mundo.](https://www.youtube.com/watch?v=IYsRmLFFDSI)
 - [¿Ya lo probaste tú?](https://www.youtube.com/shorts/M3DTyLC-4GM)
 - [Aprendamos a usar MicroK8S en Ubuntu](https://www.youtube.com/watch?v=XUSo306vlec)
 - [¿Piensas en accesibilidad al crear tu software?](https://www.youtube.com/shorts/EHk_0ZsYVQ8)
-- [Así trabajo ahora con mis proyectos de software](https://www.youtube.com/watch?v=pYxvO25iR7I)
 <!-- YOUTUBE:END -->
 
 
