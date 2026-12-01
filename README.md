@@ -29,10 +29,11 @@
 
 ### :zap: Actividad reciente
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [CodeLead-ai/codelead-pinboard](https://github.com/CodeLead-ai/codelead-pinboard)<br>
+1. ⭐ Starred [praveenkulkarni1996/average-competitive-programming](https://github.com/praveenkulkarni1996/average-competitive-programming)<br>
+2. ⭐ Starred [CodeLead-ai/codelead-pinboard](https://github.com/CodeLead-ai/codelead-pinboard)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, November 30th, 2026, 1:14:54 PM
+Last Updated: Tuesday, December 1st, 2026, 12:23:19 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ### :zap: Mis últimos videos
