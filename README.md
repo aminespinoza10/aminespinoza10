@@ -38,11 +38,11 @@ Last Updated: Saturday, December 5th, 2026, 1:10:24 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¡Adiós a Telnet en Windows! 😭😭](https://www.youtube.com/shorts/J6D_76nqHzI)
 - [Aprendamos a usar MicroK8S en Ubuntu](https://www.youtube.com/watch?v=XUSo306vlec)
 - [¿Habías escuchado de los skills para Azure?](https://www.youtube.com/shorts/LBw4C92LO2Y)
 - [¿Cuándo debo usar un MCP y cuándo un skill?](https://www.youtube.com/watch?v=bd5mcwAId_Y)
 - [A veces olvidamos que el software es el mejor negocio del mundo.](https://www.youtube.com/watch?v=IYsRmLFFDSI)
-- [¿Ya lo probaste tú?](https://www.youtube.com/shorts/M3DTyLC-4GM)
 <!-- YOUTUBE:END -->
 
 
