@@ -38,11 +38,11 @@ Last Updated: Thursday, December 10th, 2026, 1:20:55 AM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [Tips para mejorar a tus agentes de desarrollo](https://www.youtube.com/watch?v=woJ9zHTiiTM)
+- [¿Y tu pagaste por WinRAR?](https://www.youtube.com/shorts/i8sXoAZSwKA)
 - [¿Qué tan bueno eres en System Design?](https://www.youtube.com/watch?v=QId3Ep69nMs)
 - [¿Qué patrones de diseño usas más?](https://www.youtube.com/shorts/cvkL2tf-VAs)
 - [¡Adiós a Telnet en Windows! 😭😭](https://www.youtube.com/shorts/J6D_76nqHzI)
-- [Aprendamos a usar MicroK8S en Ubuntu](https://www.youtube.com/watch?v=XUSo306vlec)
-- [¿Habías escuchado de los skills para Azure?](https://www.youtube.com/shorts/LBw4C92LO2Y)
 <!-- YOUTUBE:END -->
 
 
