@@ -40,8 +40,8 @@ Last Updated: Friday, December 11th, 2026, 1:03:13 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
-- [Hora de observar a nuestro Claude con Grafana](https://www.youtube.com/watch?v=sh_mh7OXKWM)
 - [Tips para mejorar a tus agentes de desarrollo](https://www.youtube.com/watch?v=woJ9zHTiiTM)
+- [Hora de observar a nuestro Claude con Grafana](https://www.youtube.com/watch?v=sh_mh7OXKWM)
 - [¿Y tu pagaste por WinRAR?](https://www.youtube.com/shorts/i8sXoAZSwKA)
 - [¿Qué tan bueno eres en System Design?](https://www.youtube.com/watch?v=QId3Ep69nMs)
 - [¿Qué patrones de diseño usas más?](https://www.youtube.com/shorts/cvkL2tf-VAs)
