@@ -39,11 +39,11 @@ Last Updated: Monday, December 14th, 2026, 1:12:15 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¿Aún valen la pena los libros de tecnología?](https://www.youtube.com/watch?v=20T-hDM3Xgg)
 - [El comando grep. ¡Súper útil!](https://www.youtube.com/shorts/drMkAkNjW_A)
 - [Tips para mejorar a tus agentes de desarrollo](https://www.youtube.com/watch?v=woJ9zHTiiTM)
 - [Hora de observar a nuestro Claude con Grafana](https://www.youtube.com/watch?v=sh_mh7OXKWM)
 - [¿Y tu pagaste por WinRAR?](https://www.youtube.com/shorts/i8sXoAZSwKA)
-- [¿Qué tan bueno eres en System Design?](https://www.youtube.com/watch?v=QId3Ep69nMs)
 <!-- YOUTUBE:END -->
 
 
