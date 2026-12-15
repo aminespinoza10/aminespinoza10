@@ -39,11 +39,11 @@ Last Updated: Tuesday, December 15th, 2026, 1:07:14 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [Esta es mi herramienta favorita de terminal](https://www.youtube.com/shorts/5H0Jm-C-AaA)
 - [¿Aún valen la pena los libros de tecnología?](https://www.youtube.com/watch?v=20T-hDM3Xgg)
 - [El comando grep. ¡Súper útil!](https://www.youtube.com/shorts/drMkAkNjW_A)
 - [Tips para mejorar a tus agentes de desarrollo](https://www.youtube.com/watch?v=woJ9zHTiiTM)
 - [Hora de observar a nuestro Claude con Grafana](https://www.youtube.com/watch?v=sh_mh7OXKWM)
-- [¿Y tu pagaste por WinRAR?](https://www.youtube.com/shorts/i8sXoAZSwKA)
 <!-- YOUTUBE:END -->
 
 
