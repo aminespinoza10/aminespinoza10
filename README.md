@@ -39,11 +39,11 @@ Last Updated: Wednesday, December 16th, 2026, 1:10:03 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¿Cuánto sabes de Terraform?](https://www.youtube.com/shorts/oAnNau5ncwc)
 - [Esta es mi herramienta favorita de terminal](https://www.youtube.com/shorts/5H0Jm-C-AaA)
 - [¿Aún valen la pena los libros de tecnología?](https://www.youtube.com/watch?v=20T-hDM3Xgg)
 - [El comando grep. ¡Súper útil!](https://www.youtube.com/shorts/drMkAkNjW_A)
 - [Tips para mejorar a tus agentes de desarrollo](https://www.youtube.com/watch?v=woJ9zHTiiTM)
-- [Hora de observar a nuestro Claude con Grafana](https://www.youtube.com/watch?v=sh_mh7OXKWM)
 <!-- YOUTUBE:END -->
 
 
