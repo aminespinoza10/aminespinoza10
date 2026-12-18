@@ -39,11 +39,11 @@ Last Updated: Friday, December 18th, 2026, 1:09:55 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¿Quieres jugar un rato con Linux?](https://www.youtube.com/shorts/6nqMiLPpKcs)
 - [Hora de observar a nuestro Claude con Grafana](https://www.youtube.com/watch?v=sh_mh7OXKWM)
 - [¿Por qué existen tantos &quot;OPS&quot; en el software?](https://www.youtube.com/watch?v=aNZ1K-_ViAQ)
 - [¿Cuánto sabes de Terraform?](https://www.youtube.com/shorts/oAnNau5ncwc)
 - [Esta es mi herramienta favorita de terminal](https://www.youtube.com/shorts/5H0Jm-C-AaA)
-- [¿Aún valen la pena los libros de tecnología?](https://www.youtube.com/watch?v=20T-hDM3Xgg)
 <!-- YOUTUBE:END -->
 
 
