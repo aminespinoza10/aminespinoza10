@@ -39,11 +39,11 @@ Last Updated: Friday, December 18th, 2026, 12:55:46 AM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¿Por qué existen tantos &quot;OPS&quot; en el software?](https://www.youtube.com/watch?v=aNZ1K-_ViAQ)
 - [¿Cuánto sabes de Terraform?](https://www.youtube.com/shorts/oAnNau5ncwc)
 - [Esta es mi herramienta favorita de terminal](https://www.youtube.com/shorts/5H0Jm-C-AaA)
 - [¿Aún valen la pena los libros de tecnología?](https://www.youtube.com/watch?v=20T-hDM3Xgg)
 - [El comando grep. ¡Súper útil!](https://www.youtube.com/shorts/drMkAkNjW_A)
-- [Tips para mejorar a tus agentes de desarrollo](https://www.youtube.com/watch?v=woJ9zHTiiTM)
 <!-- YOUTUBE:END -->
 
 
