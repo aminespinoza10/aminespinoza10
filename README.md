@@ -39,11 +39,11 @@ Last Updated: Tuesday, December 22nd, 2026, 1:11:52 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¡Aquí tienes TODO lo que necesitas saber de SSH!](https://www.youtube.com/watch?v=t23HM3GYaZk)
 - [Monitorea tu sistema con btop](https://www.youtube.com/shorts/4a2kazfvn9U)
 - [¡Soy muy feliz de dejar de usar expresiones regulares!](https://www.youtube.com/shorts/X9BIbwWXFJA)
 - [¿Quieres jugar un rato con Linux?](https://www.youtube.com/shorts/6nqMiLPpKcs)
 - [Hora de observar a nuestro Claude con Grafana](https://www.youtube.com/watch?v=sh_mh7OXKWM)
-- [¿Por qué existen tantos &quot;OPS&quot; en el software?](https://www.youtube.com/watch?v=aNZ1K-_ViAQ)
 <!-- YOUTUBE:END -->
 
 
