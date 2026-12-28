@@ -39,11 +39,11 @@ Last Updated: Monday, December 28th, 2026, 1:13:31 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¡Aprende los conceptos básicos de Linux en menos de 15 minutos!](https://www.youtube.com/watch?v=EvvTf7Qannw)
 - [¡Diseña esquemas en lugar de sentencias SQL!](https://www.youtube.com/shorts/gFMRiKEEH_4)
 - [¡Aprende de programación asíncrona y multithreading con coctelería!](https://www.youtube.com/watch?v=7bOxO0cM6bg)
 - [¡Aquí tienes TODO lo que necesitas saber de SSH!](https://www.youtube.com/watch?v=t23HM3GYaZk)
 - [Monitorea tu sistema con btop](https://www.youtube.com/shorts/4a2kazfvn9U)
-- [¡Soy muy feliz de dejar de usar expresiones regulares!](https://www.youtube.com/shorts/X9BIbwWXFJA)
 <!-- YOUTUBE:END -->
 
 
