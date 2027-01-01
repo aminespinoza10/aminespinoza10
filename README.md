@@ -38,11 +38,11 @@ Last Updated: Friday, January 1st, 2027, 1:10:44 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [Diseño de sistemas y arquitectura de software. ¿Son lo mismo?](https://www.youtube.com/shorts/Vsxcplnpt9Q)
 - [Esto aprendí en 2026 como ingeniero de software](https://www.youtube.com/watch?v=AI2Pc3wF8QA)
 - [¡Aprende los conceptos básicos de Linux en menos de 15 minutos!](https://www.youtube.com/watch?v=EvvTf7Qannw)
 - [¡Diseña esquemas en lugar de sentencias SQL!](https://www.youtube.com/shorts/gFMRiKEEH_4)
 - [¡Aprende de programación asíncrona y multithreading con coctelería!](https://www.youtube.com/watch?v=7bOxO0cM6bg)
-- [¡Aquí tienes TODO lo que necesitas saber de SSH!](https://www.youtube.com/watch?v=t23HM3GYaZk)
 <!-- YOUTUBE:END -->
 
 
