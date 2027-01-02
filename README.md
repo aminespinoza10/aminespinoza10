@@ -38,11 +38,11 @@ Last Updated: Saturday, January 2nd, 2027, 1:08:05 PM
 
 ### :zap: Mis últimos videos
 <!-- YOUTUBE:START -->
+- [¿Qué tanto sabes de AWS?](https://www.youtube.com/shorts/tYeIy2dzo8Q)
 - [Diseño de sistemas y arquitectura de software. ¿Son lo mismo?](https://www.youtube.com/shorts/Vsxcplnpt9Q)
 - [Esto aprendí en 2026 como ingeniero de software](https://www.youtube.com/watch?v=AI2Pc3wF8QA)
 - [¡Aprende los conceptos básicos de Linux en menos de 15 minutos!](https://www.youtube.com/watch?v=EvvTf7Qannw)
 - [¡Diseña esquemas en lugar de sentencias SQL!](https://www.youtube.com/shorts/gFMRiKEEH_4)
-- [¡Aprende de programación asíncrona y multithreading con coctelería!](https://www.youtube.com/watch?v=7bOxO0cM6bg)
 <!-- YOUTUBE:END -->
 
 
